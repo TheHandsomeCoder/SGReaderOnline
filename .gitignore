@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Compiled output
+*.js
+!cli.js
+!index.js
+!BinaryReader.js
+!SGBitmap.js
+!SGFile.js
+!SGImage.js
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Test output
+test_output/
+
+# Sample files (large binaries)
+sample_files/
+
+# Claude Code local settings
+.claude/
+
+# Extracted images
+extracted/
