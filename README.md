@@ -1,5 +1,7 @@
 # SGReaderOnline
 
+** This tool was nearly entirely AI written for the single purpose of pulling images from Zeus. It may or may not work for the other games and I will rarely be updating it **
+
 A tool for extracting and viewing image assets from Sierra Entertainment city-building games (Caesar 3, Pharaoh, Zeus, Emperor).
 
 ## Features
